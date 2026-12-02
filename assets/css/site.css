@@ -217,6 +217,9 @@ p { max-width: 64ch; text-wrap: pretty; }
 .swot .board.red .slot { background: rgb(0 0 0 / 0.22); color: oklch(92% 0.02 23.3); }
 .swot .board.red .slot::before { color: var(--accent-ink); }
 .swot .board .slot { font-family: var(--font-display); font-style: normal; font-size: var(--step-lead); background: var(--surface-2); }
+.swot-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--slat-gap); }
+.swot-list .slat { font-size: var(--step-lead); padding: 0.45em 0.6em; line-height: 1.15; }
+.swot .board.red .slat { background: rgb(0 0 0 / 0.22); color: var(--accent-ink); }
 
 /* ---------- STAR stories ---------- */
 .story { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); row-gap: var(--s4); }
@@ -336,6 +339,7 @@ p { max-width: 64ch; text-wrap: pretty; }
   .swot .board { padding: var(--s2); }
   .swot .board h2 { font-size: 1.375rem; }
   .swot .board .slot { font-size: var(--step-body); padding: var(--s2); }
+  .swot-list .slat { font-size: 0.9375rem; padding: 0.5em; }
   .footer a, .nav-links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
   .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .facts { grid-template-columns: 1fr 1fr; }
