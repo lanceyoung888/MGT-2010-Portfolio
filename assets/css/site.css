@@ -153,7 +153,7 @@ p { max-width: 64ch; text-wrap: pretty; }
 .hero .board .slat.number .what { font-size: var(--step-lead); font-family: var(--font-display); }
 .hero .board .slat.number .roundel { width: 1.3em; height: 1.3em; }
 .hero figure { grid-column: 8 / -1; grid-row: 1 / span 2; position: relative; min-height: 30rem; }
-.hero figure img { height: 100%; }
+.hero figure img { height: 100%; object-position: 50% 60%; }
 .hero .intro { grid-column: 1 / span 7; display: grid; gap: var(--s3); }
 
 /* ---------- section heading row ---------- */
@@ -368,7 +368,8 @@ ol.canvas-steps { list-style: decimal; margin: 0; padding-left: 1.5em; display: 
   .reading-aside { margin-bottom: var(--s4); }
   .star, .story.has-photo .star { grid-template-columns: minmax(0, 1fr); }
   .story.has-photo .star-photo { grid-column: 1; grid-row: 1; }
-  .star-photo img, .aside-photo img { height: auto; aspect-ratio: 3 / 2; }
+  .star-photo img, .aside-photo img { height: auto; aspect-ratio: 4 / 5; }
+  .star-photo, .aside-photo { width: min(100%, 24rem); }
   .reading-aside .aside-photo { position: static; }
   .project .meta, .project .doc, .project:nth-of-type(even) .meta, .project:nth-of-type(even) .doc { grid-column: 1 / -1; grid-row: auto; }
   .project .doc { position: static; }
@@ -384,6 +385,7 @@ ol.canvas-steps { list-style: decimal; margin: 0; padding-left: 1.5em; display: 
   .index-group h3, .index-group ul { grid-column: 1 / -1; }
   .index-group h3 { margin-bottom: var(--s2); }
   .stats, .split-table, .specimens, .strip { grid-template-columns: 1fr; }
+  .specimens { gap: var(--s4); }
   .stats { gap: var(--s5); }
   .button { white-space: normal; text-align: center; min-height: 3rem; padding-block: var(--s2); max-width: 100%; }
   .swot .board { padding: var(--s2); }
@@ -393,6 +395,8 @@ ol.canvas-steps { list-style: decimal; margin: 0; padding-left: 1.5em; display: 
   .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .swatch:last-child { grid-column: 1 / -1; }
   .facts { grid-template-columns: 1fr 1fr; }
+  .fact:first-child { grid-column: 1 / -1; }
+  .on-photo .card { margin-top: var(--s3); }
   .ai-use h2, .ai-use .fields { grid-column: 1 / -1; }
   .pager { grid-template-columns: 1fr; }
   .sub, .swot .board h2 { font-size: 1.25rem; }
