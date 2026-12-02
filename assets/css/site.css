@@ -318,6 +318,9 @@ p { max-width: 64ch; text-wrap: pretty; }
 .ai-use h2 { grid-column: 1 / span 4; font-size: var(--step-lead); }
 .ai-use .fields { grid-column: 5 / -1; display: grid; gap: var(--slat-gap); }
 .ai-use .slot { background: var(--surface-2); }
+.ai-field { background: var(--surface-2); padding: var(--s3); display: grid; gap: var(--s1); }
+.ai-k { font-size: var(--step-small); color: var(--muted); font-weight: 500; }
+.ai-field a { overflow-wrap: anywhere; }
 
 /* ---------- prev / next ---------- */
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: var(--slat-gap); }
