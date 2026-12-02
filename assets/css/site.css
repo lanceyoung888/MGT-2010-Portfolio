@@ -204,6 +204,9 @@ p { max-width: 64ch; text-wrap: pretty; }
 .cites { display: grid; gap: var(--slat-gap); }
 .cites li { counter-increment: cite; }
 
+.essay p { max-width: 68ch; }
+.essay p + p { margin-top: 1em; }
+
 /* ---------- stats (thought piece) ---------- */
 .stats { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--slat-gap); }
 .stat { background: var(--surface); padding: var(--s3); display: grid; gap: var(--s2); align-content: start; }
