@@ -248,6 +248,21 @@ p { max-width: 64ch; text-wrap: pretty; }
 .split-table .col.red > h3 { background: var(--accent); color: var(--accent-ink); }
 .figure-slot-box { background: var(--surface); aspect-ratio: 16 / 9; display: grid; place-items: center; color: var(--muted); font-style: italic; padding: var(--s4); text-align: center; }
 
+.scqa { display: grid; gap: var(--slat-gap); margin-top: var(--s4); }
+.scqa-row { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: var(--slat-gap); }
+.scqa-row h3 { font-size: var(--step-body); background: var(--surface-2); padding: var(--s3); align-items: start; }
+.scqa-row p { background: var(--surface); padding: var(--s3); max-width: none; }
+.vs { width: 100%; border-collapse: separate; border-spacing: var(--slat-gap); margin: calc(var(--slat-gap) * -1); table-layout: fixed; }
+.vs th { text-align: left; font-family: var(--font-display); font-weight: 400; font-size: var(--step-lead); background: var(--surface-2); padding: var(--s2) var(--s3); }
+.vs th.red { background: var(--accent); color: var(--accent-ink); }
+.vs td { background: var(--surface); padding: var(--s3); vertical-align: top; }
+.canvas-card { background: var(--surface); padding: var(--s4); display: grid; gap: var(--s3); }
+.canvas-card h3 { font-size: var(--step-lead); justify-self: start; padding: 0.3em 0.5em; }
+.canvas-steps { list-style: decimal; margin: 0; padding-left: 1.5em; display: grid; gap: var(--s2); }
+.canvas-steps li { padding-left: var(--s1); }
+.canvas-steps li::marker { font-family: var(--font-display); color: var(--muted); }
+.canvas-close { font-weight: 500; }
+
 /* ---------- projects ---------- */
 .project { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); row-gap: var(--s4); }
 .project + .project { margin-top: var(--section); }
@@ -355,6 +370,8 @@ p { max-width: 64ch; text-wrap: pretty; }
   .pager .next { text-align: left; }
   .on-photo .card { justify-self: stretch; width: auto; }
   .star-row { grid-template-columns: 3.25rem minmax(0, 1fr); }
+  .scqa-row { grid-template-columns: 1fr; }
+  .vs th, .vs td { padding: var(--s2); font-size: var(--step-small); }
   .star-row .letter { font-size: 1.5rem; }
   .story + .story { margin-top: var(--s6); }
   .nav-links { margin-left: 0; width: 100%; gap: var(--s3); }

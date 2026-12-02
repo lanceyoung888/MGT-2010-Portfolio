@@ -27,33 +27,37 @@
   <div class="board"><h1 class="board-title"><span class="slat">AI</span> <span class="slat red">Project</span></h1><p class="board-sub">Lance Young, career portfolio</p></div>
   <figure><img class="cover" src="../assets/img/p15-wufr-nose-1200.jpg" srcset="../assets/img/p15-wufr-nose-1200.jpg 1200w, ../assets/img/p15-wufr-nose-2400.jpg 2400w" sizes="(max-width: 64rem) 100vw, 50vw" width="2400" height="1600" alt="The nose of the WashU Racing car at its unveiling, photographed by Lance Young" fetchpriority="high" decoding="async"></figure>
 </header>
-<section class="wrap grid section" aria-labelledby="ai-problem-h">
-  <div class="reading-aside"><h2 id="ai-problem-h" class="sub">The problem</h2></div>
+<section class="wrap grid section" aria-labelledby="ai-title-h" data-source="Lance, verbatim">
+  <div class="reading-aside"></div>
   <div class="reading">
-    <h3 class="sub"><span class="slot inline" data-slot="ai-title" data-label="Project title">Your title</span></h3>
-    <div class="slot mid" data-slot="ai-problem" data-label="Name the problem"></div>
-    <div class="slot " data-slot="ai-framework" data-label="Storytelling framework used">SCQA, SBI, Pyramid Principle, or other</div>
+    <h2 id="ai-title-h" class="sub">Automating Sponsorship Proposal Forms</h2>
+    <div class="scqa"><div class="scqa-row"><h3 class="slat">Situation</h3><p>WashU Racing&#x27;s sponsors are valued at over $700,000, and new sponsorships need university approval before we can accept them. Each approval starts with a written proposal form.</p></div><div class="scqa-row"><h3 class="slat">Complication</h3><p>Writing every form by hand took over 60 hours a semester, and our five-person team lacked the time and resources to complete this, as well as our other responsibilities.</p></div><div class="scqa-row"><h3 class="slat">Question</h3><p>How could our team get sponsors approved faster without lowering the quality of our forms or losing control of what we send to the university?</p></div><div class="scqa-row"><h3 class="slat red">Answer</h3><p>I built an AI-assisted workflow where Claude drafts, files and tracks each form, and I review everything before it&#x27;s submitted.</p></div></div>
   </div>
 </section>
-<section class="wrap grid section" aria-labelledby="ai-story-h">
-  <div class="reading-aside"><h2 id="ai-story-h" class="sub">The approach</h2></div>
-  <div class="reading">
-    <div class="stack"><div class="slot " data-slot="ai-sec-1-h" data-label="Framework section 1: heading">e.g. the section name your framework uses</div><div class="slot mid" data-slot="ai-sec-1" data-label="Framework section 1"></div></div><div class="stack"><div class="slot " data-slot="ai-sec-2-h" data-label="Framework section 2: heading">e.g. the section name your framework uses</div><div class="slot mid" data-slot="ai-sec-2" data-label="Framework section 2"></div></div><div class="stack"><div class="slot " data-slot="ai-sec-3-h" data-label="Framework section 3: heading">e.g. the section name your framework uses</div><div class="slot mid" data-slot="ai-sec-3" data-label="Framework section 3"></div></div><div class="stack"><div class="slot " data-slot="ai-sec-4-h" data-label="Framework section 4: heading">e.g. the section name your framework uses</div><div class="slot mid" data-slot="ai-sec-4" data-label="Framework section 4"></div></div>
-    <div class="slot mid" data-slot="ai-asked" data-label="What you asked AI to do, and why"></div>
-    <div class="slot mid" data-slot="ai-changed" data-label="How the AI-assisted approach changed or improved the solution"></div>
-  </div>
+<section class="wrap grid section" aria-labelledby="ai-asked-h">
+  <div class="reading-aside"><h2 id="ai-asked-h" class="sub">What I asked AI to do, and why</h2></div>
+  <div class="reading essay"><p>I had Claude research each company, draft its proposal form in our approved house style, file it, update our Sponsorship Hub tracker and submit the form on WUGO after I reviewed it. I picked this task because it&#x27;s repetitive and follows clear rules. Since we had already submitted a couple by hand, I was able to feed Claude examples of what good outputs looked like. All Claude outputs were checked by hand before submitting.</p></div>
 </section>
 <section class="wrap grid section" aria-labelledby="ai-split-h">
-  <h2 id="ai-split-h" class="sub" style="grid-column:1/-1;margin-bottom:var(--s4)">AI versus me</h2>
-  <div class="split-table">
-    <div class="col"><h3>What AI contributed</h3><div class="slot " data-slot="ai-did-1" data-label="AI contribution 1"></div><div class="slot " data-slot="ai-did-2" data-label="AI contribution 2"></div><div class="slot " data-slot="ai-did-3" data-label="AI contribution 3"></div><div class="slot " data-slot="ai-did-4" data-label="AI contribution 4"></div></div>
-    <div class="col red"><h3>What I did</h3><div class="slot " data-slot="me-did-1" data-label="Your contribution 1"></div><div class="slot " data-slot="me-did-2" data-label="Your contribution 2"></div><div class="slot " data-slot="me-did-3" data-label="Your contribution 3"></div><div class="slot " data-slot="me-did-4" data-label="Your contribution 4"></div></div>
-  </div>
+  <h2 id="ai-split-h" class="sub" style="grid-column:1/-1;margin-bottom:var(--s4)">AI vs. me</h2>
+  <table class="vs" style="grid-column:1/-1">
+    <thead><tr><th scope="col">What AI contributed</th><th scope="col" class="red">What I did</th></tr></thead>
+    <tbody><tr><td>Researched each company&#x27;s background and fit with our team</td><td>Designed the workflow, wrote its instructions, and tested and fixed it until the forms came out right</td></tr><tr><td>Drafted every form in our house style</td><td>Trained the AI on forms the university had already approved, so its drafts matched that clean, approved style</td></tr><tr><td>Filed forms and updated the Sponsorship Hub</td><td>Reviewed and edited every form before it was submitted</td></tr><tr><td>Submitted reviewed forms on WUGO and drafted emails to university staff</td><td>Reviewed and sent every email to university staff myself</td></tr></tbody>
+  </table>
+</section>
+<section class="wrap grid section" aria-labelledby="ai-changed-h">
+  <div class="reading-aside"><h2 id="ai-changed-h" class="sub">How AI changed the solution</h2></div>
+  <div class="reading essay"><p>The workflow has saved our team over 60 hours a semester. Every form follows the same structure, so fewer forms get sent back for revisions, and the sponsorship hub I built always shows where each form is in the approval process. The hub is our team&#x27;s central tracker for every sponsorship, with each sponsor&#x27;s approval status, form link and contract status in one place. Instead of typing out forms, I spend that time on the sponsors themselves.</p></div>
 </section>
 <section class="wrap grid section" aria-labelledby="ai-canvas-h">
-  <div class="reading-aside"><h2 id="ai-canvas-h" class="sub">AI Task Canvas</h2></div>
+  <div class="reading-aside"><h2 id="ai-canvas-h" class="sub">AI Task Canvas and deliverable</h2></div>
   <div class="reading">
-    <figure class="figure-slot-box" data-slot="ai-canvas-image">AI Task Canvas image goes here</figure>
+    <div class="canvas-card">
+      <h3 class="slat red">AI Task Canvas:</h3>
+      <p>You&#x27;re helping WashU Racing&#x27;s business team write University sponsorship proposal forms. For each company I name:</p>
+      <ol class="canvas-steps"><li>Check our Sponsorship Hub and forms folder to see if a form already exists, and read our team needs doc for what we want from this company. If you don&#x27;t know the item, quantity or spec, ask me before researching.</li><li>Research the company: its legal name, website, mission in its own words, any past contact or purchases with our team, and the list price of what we need. Return evidence with sources, not prose.</li><li>Answer each question on the University&#x27;s proposal form in our house style: short, plain, first person plural, one or two sentences per answer, under each question&#x27;s word limit, with no hedging and no backstory. Use forms the University already approved as the model for tone.</li><li>Fill in the form template, file it in our forms folder, and add or update the company&#x27;s row in the Sponsorship Hub with its status, subsystem, contribution type, contact and form link. Mark it review ready, or info needed with the exact question and who to ask.</li><li>Don&#x27;t submit anything until I&#x27;ve reviewed it. Once I approve, submit it on WUGO exactly as written, confirm the receipt page, mark it Submitted in the hub and move it to the Sent folder.</li></ol>
+      <p class="canvas-close">Never contact a company, promise University branding, or submit a form I haven&#x27;t reviewed.</p>
+    </div>
     <div class="row-buttons"><span class="button is-placeholder" data-slot="ai-deliverable-link" aria-disabled="true">Final deliverable (link to add)</span></div>
   </div>
 </section>
