@@ -376,6 +376,7 @@ p { max-width: 64ch; text-wrap: pretty; }
   .index-group h3 { margin-bottom: var(--s2); }
   .stats, .split-table, .specimens, .strip { grid-template-columns: 1fr; }
   .stats { gap: var(--s5); }
+  .button { white-space: normal; text-align: center; min-height: 3rem; padding-block: var(--s2); max-width: 100%; }
   .reading > h2.sub { font-size: 1.25rem; }
   .swot .board { padding: var(--s2); }
   .swot .board h2 { font-size: 1.375rem; }
