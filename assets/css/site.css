@@ -234,6 +234,10 @@ p { max-width: 64ch; text-wrap: pretty; }
 .star-row { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: var(--slat-gap); }
 .star-row .letter { background: var(--surface-2); font-family: var(--font-display); font-size: 1.75rem; display: grid; place-items: center; line-height: 1; }
 .star-row .letter.red { background: var(--accent); color: var(--accent-ink); }
+.star-text { background: var(--surface); padding: var(--s3); display: grid; gap: var(--s1); }
+.star-label { font-size: var(--step-small); color: var(--muted); font-weight: 500; }
+.star-row { align-items: stretch; }
+.star-row .letter { align-self: stretch; }
 .story:nth-of-type(even) header { grid-column: 8 / -1; grid-row: 1; }
 .story:nth-of-type(even) .star { grid-column: 1 / span 6; grid-row: 1; }
 
