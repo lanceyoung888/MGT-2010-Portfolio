@@ -1,36 +1,5 @@
-/* Recruiter mode, copy email, and the LinkedIn cover export. Everything works without it. */
+/* Copy email and the LinkedIn cover export. Everything works without it. */
 (function () {
-  var root = document.documentElement;
-  var KEY = "ly-recruiter";
-
-  function read() { try { return localStorage.getItem(KEY) === "1"; } catch (e) { return false; } }
-  function write(on) { try { localStorage.setItem(KEY, on ? "1" : "0"); } catch (e) {} }
-
-  function apply(on) {
-    root.classList.toggle("recruiter", on);
-    document.querySelectorAll("[data-recruiter-toggle]").forEach(function (b) {
-      b.setAttribute("aria-pressed", on ? "true" : "false");
-    });
-  }
-
-  apply(read());
-  /* in recruiter mode the full index is hidden: send #portfolio to the quick list */
-  function toQuick() {
-    if (root.classList.contains("recruiter") && location.hash === "#portfolio") {
-      var q = document.getElementById("portfolio-quick");
-      if (q) q.scrollIntoView();
-    }
-  }
-  window.addEventListener("hashchange", toQuick);
-  window.addEventListener("DOMContentLoaded", toQuick);
-  document.querySelectorAll("[data-recruiter-toggle]").forEach(function (b) {
-    b.hidden = false;
-    b.addEventListener("click", function () {
-      var on = !root.classList.contains("recruiter");
-      apply(on); write(on);
-    });
-  });
-
   document.querySelectorAll("[data-copy]").forEach(function (b) {
     b.hidden = false;
     b.addEventListener("click", function () {

@@ -93,13 +93,6 @@ p { max-width: 64ch; text-wrap: pretty; }
 .nav-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform var(--t-hover) var(--ease-out); }
 .nav-links a:hover::after, .nav-links a[aria-current="page"]::after { transform: scaleX(1); }
 
-/* recruiter toggle: a real switch */
-.toggle { display: inline-flex; align-items: center; gap: var(--s2); font-weight: 500; min-height: 2.75rem; }
-.toggle .track { width: 2.75rem; height: 1.5rem; background: var(--surface-3); position: relative; transition: background-color var(--t-hover) ease; }
-.toggle .knob { position: absolute; top: 3px; left: 3px; width: calc(1.5rem - 6px); height: calc(1.5rem - 6px); background: var(--ink); transition: transform var(--t-hover) var(--ease-out); }
-.toggle[aria-pressed="true"] .track { background: var(--accent); }
-.toggle[aria-pressed="true"] .knob { transform: translateX(1.25rem); }
-
 /* ---------- buttons ---------- */
 .button { display: inline-flex; align-items: center; justify-content: center; gap: var(--s2); min-height: 3rem; padding: 0 1.4rem; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 500; white-space: nowrap; transition: transform var(--t-press) var(--ease-out), background-color var(--t-hover) ease; }
 .button:hover { background: var(--accent-hover); }
@@ -309,17 +302,6 @@ p { max-width: 64ch; text-wrap: pretty; }
 [data-copy].copied .ok { display: inline; }
 [data-copy].copied .label { display: none; }
 
-/* ---------- recruiter mode ---------- */
-[data-recruiter-only] { display: none; }
-.recruiter [data-recruiter-only] { display: block; }
-.recruiter [data-recruiter-hide] { display: none !important; }
-.glance { padding-block: var(--s5); }
-.glance .grid { row-gap: var(--s4); }
-.glance .who { grid-column: 1 / span 4; display: grid; gap: var(--s3); align-content: start; }
-.glance .who img { width: 60%; aspect-ratio: 4 / 5; object-fit: cover; }
-.glance .list { grid-column: 6 / -1; display: grid; gap: var(--slat-gap); }
-.glance .list a { min-height: 3.25rem; font-size: var(--step-lead); }
-
 /* ---------- phone ---------- */
 @media (max-width: 64rem) {
   .hero figure { grid-row: auto; }
@@ -343,7 +325,6 @@ p { max-width: 64ch; text-wrap: pretty; }
   .swatches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .icons .roundel-big, .icons .icon-notes { grid-column: 1 / -1; }
   .adjectives { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .glance .who, .glance .list { grid-column: 1 / -1; }
 }
 @media (max-width: 40rem) {
   .nav { position: static; }
