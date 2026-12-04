@@ -92,7 +92,7 @@ p { max-width: 64ch; text-wrap: pretty; }
 .nav-links { display: flex; gap: var(--s3); margin-left: auto; flex-wrap: wrap; align-items: center; }
 .nav-links a { position: relative; text-decoration: none; font-weight: 500; display: inline-flex; align-items: center; min-height: 2.75rem; }
 .nav-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform var(--t-hover) var(--ease-out); }
-.nav-links a:hover::after, .nav-links a[aria-current="page"]::after { transform: scaleX(1); }
+.nav-links a:hover::after, .nav-links a[aria-current]::after { transform: scaleX(1); }
 
 /* ---------- buttons ---------- */
 .button { display: inline-flex; align-items: center; justify-content: center; gap: var(--s2); min-height: 3rem; padding: 0 1.4rem; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 500; white-space: nowrap; transition: transform var(--t-press) var(--ease-out), background-color var(--t-hover) ease; }
@@ -353,6 +353,7 @@ ol.canvas-steps { list-style: decimal; margin: 0; padding-left: 1.5em; display: 
 .footer .links a, .footer .links .copy-btn { display: inline-flex; align-items: center; min-height: 2.75rem; line-height: 1.2; }
 .footer a { font-weight: 500; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 .footer .imprint { font-size: var(--step-small); }
+.copy-btn[hidden], .footer .links .copy-btn[hidden] { display: none; }
 .copy-btn { display: inline-flex; align-items: center; gap: var(--s1); font-weight: 500; text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; min-height: 2.75rem; }
 [data-copy] .ok { display: none; }
 [data-copy].copied .ok { display: inline; }
